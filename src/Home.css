@@ -1,16 +1,112 @@
+/* Global resets */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f5f6fa;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding-top: 40px;
+}
+
+/* Form section */
 .form {
-    margin-top: 30px;
     text-align: center;
+    background: white;
+    padding: 25px;
+    width: 350px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+}
+
+.form h1 {
+    margin-bottom: 15px;
+    font-size: 24px;
+    color: #222;
+}
+
+.form input {
+    width: 80%;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+.form input:focus {
+    border-color: #6c5ce7;
+}
+
+.form button {
+    margin-top: 12px;
+    padding: 10px 20px;
+    background: #6c5ce7;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+.form button:hover {
+    background: #5847d1;
+}
+
+/* List styling */
+ul {
+    list-style: none;
+    width: 350px;
+    margin: 0 auto;
 }
 
 li {
+    background: white;
+    margin-bottom: 12px;
+    padding: 12px 15px;
+    border-radius: 10px;
+
     display: flex;
-    gap: 10px;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
+    gap: 10px;
+
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.06);
+    /* hover removed */
 }
 
+li input[type="checkbox"] {
+    cursor: pointer;
+}
+
+li span {
+    flex-grow: 1;
+    font-size: 16px;
+    color: #333;
+}
+
+li p {
+    cursor: pointer;
+    font-size: 20px;
+    color: #6c5ce7;
+    transition: 0.2s;
+}
+
+li p:hover {
+    color: #5847d1;
+}
+
+/* Completed task effect */
 .completed {
-    opacity: 0.5;
+    opacity: 0.6;
     text-decoration: line-through;
 }

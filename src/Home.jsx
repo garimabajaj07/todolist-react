@@ -16,7 +16,16 @@ function Home() {
         if (isEdit) {
             setTasks(
                 tasks.map((obj) => {
-                    return obj.id == editId ? { ...obj, task: input } : obj
+                    
+                    // return obj.id == editId ? { ...obj, task: input } : obj 
+
+                    if (obj.id == editId) {
+                        // if this is the task being edited
+                        return { ...obj, task: input }
+                    } else {
+                        // otherwise return the task as it is
+                        return obj
+                    }
                 })
             )
             //reset so new task can be added
@@ -32,9 +41,9 @@ function Home() {
         setIsEditing(true)
         setEditId(idToEdit)// making it global so can be used in handlesubmit
         //targeting the text
-        const objToEdit = tasks.find((obj) => {return obj.id == idToEdit})
-            setInput(objToEdit.task)
-        
+        const objToEdit = tasks.find((obj) => { return obj.id == idToEdit })
+        setInput(objToEdit.task)
+
     }
     function handleDelete(idToDelete) {
         setTasks(
